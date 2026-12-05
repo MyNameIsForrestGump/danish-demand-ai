@@ -1,0 +1,6 @@
+cd ~/Desktop/danish-demand-ai
+
+source .venv/bin/activate
+
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+python -m streamlit run app.py
